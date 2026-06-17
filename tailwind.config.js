@@ -1,0 +1,1 @@
+module.exports = { content: ["./views/**/*.{html,js,ejs,pug,hbs}", "./public/**/*.js"], theme: { extend: {} }, plugins: [] }

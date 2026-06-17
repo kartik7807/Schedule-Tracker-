@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title></title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+  </head>
+  <body class="bg-slate-900 text-slate-100 min-h-screen font-sans antialiased p-6 md:p-12">
+  
+  <!-- Header Section -->
+  <header class="max-w-6xl mx-auto text-center mb-10">
+    <h1 class="text-4xl md:text-5xl font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-cyan-400">
+      Schedule Tracker
+    </h1>
+    <p class="text-slate-400 mt-2 text-lg italic tracking-wide">
+      Track your daily schedule
+    </p>
+  </header>
+  
+  <!-- Table Container (Adds scrolling on mobile screens) -->
+  <main class="max-w-6xl mx-auto bg-slate-800 rounded-2xl shadow-2xl border border-slate-700/50 overflow-hidden">
+    <div class="overflow-x-auto">
+      <table class="w-full border-collapse text-left text-sm text-slate-300">
+        
+        <!-- Table Header -->
+        <thead class="bg-slate-700/40 border-b border-slate-700 text-xs font-semibold uppercase tracking-wider text-slate-400">
+          <tr>
+            <th scope="col" class="px-6 py-4 text-indigo-300 font-bold">TASK</th>
+            <th  scope="col" class=" Dates px-6 py-4 whitespace-nowrap">Day At Started</th>
+            <th scope="col" class="px-6 py-4 Dates">Next Day</th>
+            <th scope="col" class="px-6 py-4 Dates">Next Day</th>
+            <th scope="col" class="px-6 py-4 Dates">Next Day</th>
+            <th scope="col" class="px-6 py-4 Dates">Next Day</th>
+            <th scope="col" class="px-6 py-4 Dates">Next Day</th>
+            <th scope="col" class="px-6 py-4 Dates">Next Day</th>
+          </tr>
+        </thead>
+        
+        <!-- Table Body -->
+        <tbody class="divide-y divide-slate-700/50">
+          
+          <!-- Row 1 -->
+          <tr class="hover:bg-slate-700/20 transition-colors">
+            <th scope="row" class="px-6 py-4 font-semibold text-slate-200 whitespace-nowrap">Task 1</th>
+            <td class="px-6 py-4 text-emerald-400 font-medium whitespace-nowrap flex justify-center">done ☑️</td>
+            <!-- Matching columns 3 to 8 -->
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+          </tr>
+          
+          <!-- Row 2 -->
+          <tr class="hover:bg-slate-700/20 transition-colors">
+            <th scope="row" class="px-6 py-4 font-semibold text-slate-200 whitespace-nowrap">Task 2</th>
+            <td class="px-6 py-4 text-emerald-400 font-medium whitespace-nowrap flex justify-center">done ☑️</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+          </tr>
+          
+          <!-- Row 3 -->
+          <tr class="hover:bg-slate-700/20 transition-colors">
+            <th scope="row" class="px-6 py-4 font-semibold text-slate-200 whitespace-nowrap">Task 3</th>
+            <td class="px-6 py-4 text-emerald-400 font-medium whitespace-nowrap flex justify-center">done ☑️</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+          </tr>
+          
+          <!-- Row 4 -->
+          <tr class="hover:bg-slate-700/20 transition-colors">
+            <th scope="row" class="px-6 py-4 font-semibold text-slate-200 whitespace-nowrap">Task 4</th>
+            <td class="px-6 py-4 text-emerald-400 font-medium whitespace-nowrap flex justify-center">done ☑️</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+          </tr>
+          
+          <!-- Row 5 -->
+          <tr class="hover:bg-slate-700/20 transition-colors">
+            <th scope="row" class="px-6 py-4 font-semibold text-slate-200 whitespace-nowrap">Task 5</th>
+            <td class="px-6 py-4 text-emerald-400 font-medium whitespace-nowrap flex justify-center">done ☑️</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+          </tr>
+          
+          <!-- Row 6 -->
+          <tr class="hover:bg-slate-700/20 transition-colors">
+            <th scope="row" class="px-6 py-4 font-semibold text-slate-200 whitespace-nowrap">Task 6</th>
+            <td class="px-6 py-4 text-emerald-400 font-medium whitespace-nowrap flex justify-center">done ☑️</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+            <td class="px-6 py-4 text-slate-500">-</td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </main>
+  
+</body>
+<script src="/javascripts/script.js"></script>
+</html>
